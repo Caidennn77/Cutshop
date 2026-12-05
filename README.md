@@ -1,2 +1,0 @@
-# Cutshop
-Ai editor
